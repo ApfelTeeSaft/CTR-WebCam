@@ -1,0 +1,35 @@
+# Build artifacts
+dist/
+*.3dsx
+*.elf
+*.smdh
+*.cia
+
+# 3DS build
+3ds-app/build/
+*.o
+*.d
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (user-specific)
+config.local.json

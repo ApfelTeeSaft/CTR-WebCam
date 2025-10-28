@@ -1,0 +1,11 @@
+# 3DS Webcam Bridge - Configuration File
+# Place this file at: SD:/3ds/3ds-webcam-bridge/config.txt
+#
+# You can also edit IP/Port by pressing Y button in the app,
+# which will automatically save to this file.
+
+# Server IP address (your PC's IP)
+ip=192.168.1.100
+
+# Server port
+port=9000
